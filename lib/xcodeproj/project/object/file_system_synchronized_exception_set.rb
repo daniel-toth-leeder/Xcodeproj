@@ -35,7 +35,7 @@ module Xcodeproj
         attribute :platform_filters_by_relative_path, Hash
 
         def display_name
-          "Exceptions for \"#{GroupableHelper.parent(self).display_name}\" folder in \"#{target.name}\" target"
+          "Exceptions for \"#{GroupableHelper.parent(self).display_name}\" folder in \"#{target.display_name}\" target"
         end
       end
 
@@ -54,7 +54,7 @@ module Xcodeproj
         attribute :platform_filters_by_relative_path, Hash
 
         def display_name
-          "Exceptions for \"#{GroupableHelper.parent(self).display_name}\" folder in \"#{build_phase.name}\" build phase"
+          "Exceptions for \"#{GroupableHelper.parent(self).display_name}\" folder in \"#{build_phase.display_name}\" build phase"
         end
       end
     end
